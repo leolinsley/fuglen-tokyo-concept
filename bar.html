@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bar — Fuglen Tokyo</title>
+  <meta name="description" content="Fuglen Tokyo by night: cocktails, including the ginger daiquiri, in a vintage Norwegian room.">
+  <meta name="robots" content="noindex">
+  <link rel="alternate" hreflang="ja" href="ja/bar.html">
+  <meta name="theme-color" content="#ffffff">
+  <script>
+    /* set theme before first paint (night 18:00–06:00 local, unless toggled) */
+    (function () {
+      var d = document.documentElement, t;
+      d.className = "js";
+      try { t = sessionStorage.getItem("fuglen-theme"); } catch (e) {}
+      if (!t) { var h = new Date().getHours(); t = h >= 18 || h < 6 ? "night" : "day"; }
+      d.dataset.theme = t;
+    })();
+  </script>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="wordmark" href="index.html" aria-label="Fuglen Tokyo — home">
+        <svg class="bird" viewBox="0 0 48 40" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M2 9l13 8h12a8 8 0 0 1 13-8l7 3-6 3v4a14 14 0 0 1-14 14h-3A14 14 0 0 1 11 21zM34 9.6a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4z"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M21 32v7M29 32v7"/></svg>
+        <span class="wordmark-text"><span class="wordmark-name">FUGLEN</span><span class="wordmark-sub">TOKYO</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-label-text">Menu</span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="coffee.html">Coffee <span lang="ja" aria-hidden="true">コーヒー</span></a></li>
+          <li><a href="bar.html" aria-current="page">Bar <span lang="ja" aria-hidden="true">バー</span></a></li>
+          <li><a href="vintage.html">Vintage <span lang="ja" aria-hidden="true">ヴィンテージ</span></a></li>
+          <li><a href="shops.html">Shops <span lang="ja" aria-hidden="true">店舗</span></a></li>
+          <li><a href="story.html">Story <span lang="ja" aria-hidden="true">物語</span></a></li>
+        </ul>
+      </nav>
+      <a class="lang-switch" href="ja/bar.html" lang="ja" hreflang="ja">日本語</a>
+      <button class="theme-toggle" type="button" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M19.100 4.900l-1.800 1.800M6.700 17.300l-1.800 1.800"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/></svg>
+        <span class="visually-hidden">Night mode</span>
+        <span class="theme-label" aria-hidden="true">Day</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <figure class="photo banner"><img src="https://images.unsplash.com/photo-1597290282695-edc43d0e7129?auto=format&amp;fit=crop&amp;q=75&amp;w=1000" srcset="https://images.unsplash.com/photo-1597290282695-edc43d0e7129?auto=format&amp;fit=crop&amp;q=75&amp;w=600 600w, https://images.unsplash.com/photo-1597290282695-edc43d0e7129?auto=format&amp;fit=crop&amp;q=75&amp;w=1000 1000w, https://images.unsplash.com/photo-1597290282695-edc43d0e7129?auto=format&amp;fit=crop&amp;q=75&amp;w=1800 1800w" sizes="100vw" data-photo="bar-banner" width="1200" height="900" alt="Rows of bottles on lit wooden bar shelves" fetchpriority="high"></figure>
+    <section class="page-hero">
+      <div class="wrap">
+        <h1>When the light turns <em>amber.</em></h1>
+        <span class="jp" lang="ja">バー</span>
+        <p class="lede">Coffee by day, cocktails by night. Same teak, same chairs, a different glass in your hand.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap split">
+        <div class="reveal">
+          <span class="jp" lang="ja">夜のひととき</span>
+          <h2>The evening</h2>
+          <p>The coffee bar doesn’t close so much as change its mind. The lamps do more of the work, voices drop a little, and the shaker takes over from the kettle.</p>
+          <p>Stay for one on the way home, or settle into a vintage armchair and let the evening run.</p>
+          <p class="hours"><strong>Hours: TBC</strong></p><!-- EDIT HOURS -->
+          <div class="actions"><a class="btn" href="shops.html">Where to drink</a></div>
+        </div>
+        <div class="reveal"><figure class="photo photo--tall"><img src="https://images.unsplash.com/photo-1500217052183-bc01eee1a74e?auto=format&amp;fit=crop&amp;q=75&amp;w=1000" srcset="https://images.unsplash.com/photo-1500217052183-bc01eee1a74e?auto=format&amp;fit=crop&amp;q=75&amp;w=600 600w, https://images.unsplash.com/photo-1500217052183-bc01eee1a74e?auto=format&amp;fit=crop&amp;q=75&amp;w=1000 1000w, https://images.unsplash.com/photo-1500217052183-bc01eee1a74e?auto=format&amp;fit=crop&amp;q=75&amp;w=1800 1800w" sizes="(min-width: 60rem) 40vw, 100vw" data-photo="bar-room" width="1200" height="900" alt="A cocktail on a wooden table in warm evening light" loading="lazy" decoding="async"></figure></div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="wrap split split--top split--flip">
+        <div class="menu reveal">
+          <span class="jp" lang="ja">カクテル</span>
+          <h2>By night</h2>
+          <p class="menu-label">Sample menu</p>
+          <h3>Cocktails</h3>
+          <ul>
+              <li><strong>Ginger daiquiri</strong><span>A Fuglen favourite: the classic daiquiri with ginger</span></li>
+              <li class="is-tbc"><strong>House cocktail</strong><span>To be confirmed</span></li>
+              <li class="is-tbc"><strong>Seasonal cocktail</strong><span>To be confirmed</span></li>
+              <li class="is-tbc"><strong>Coffee cocktail</strong><span>To be confirmed</span></li>
+          </ul>
+          <h3>Without alcohol</h3>
+          <ul>
+              <li class="is-tbc"><strong>Alcohol-free option</strong><span>To be confirmed</span></li>
+          </ul>
+        </div>
+        <div class="reveal"><figure class="photo photo--tall"><img src="https://images.unsplash.com/photo-1601673732094-b0d6b8477bd4?auto=format&amp;fit=crop&amp;q=75&amp;w=1000" srcset="https://images.unsplash.com/photo-1601673732094-b0d6b8477bd4?auto=format&amp;fit=crop&amp;q=75&amp;w=600 600w, https://images.unsplash.com/photo-1601673732094-b0d6b8477bd4?auto=format&amp;fit=crop&amp;q=75&amp;w=1000 1000w, https://images.unsplash.com/photo-1601673732094-b0d6b8477bd4?auto=format&amp;fit=crop&amp;q=75&amp;w=1800 1800w" sizes="(min-width: 60rem) 40vw, 100vw" data-photo="bar-daiquiri" width="1200" height="900" alt="A pale cocktail in a stemmed glass on a white table" loading="lazy" decoding="async"></figure></div>
+      </div>
+    </section>
+
+    <section class="section section--band">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="jp" lang="ja">雰囲気</span><h2>The atmosphere</h2></div>
+        <ol class="notes notes--3 reveal">
+          <li><h3>Warm wood</h3><p class="muted">Mid-century Norwegian pieces that look their best by lamplight.</p></li>
+          <li><h3>Low light</h3><p class="muted">Amber pools on the tables, soft shadows in the corners.</p></li>
+          <li><h3>Easy company</h3><p class="muted">A neighbourhood room for slow conversation.</p></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="wordmark-name">FUGLEN</p>
+          <p class="muted">“Fuglen” means “the bird” in Norwegian.<br>Coffee by day, cocktails by night.</p>
+        </div>
+        <nav aria-label="Footer">
+          <h2>Explore</h2>
+          <ul>
+          <li><a href="coffee.html">Coffee</a></li>
+          <li><a href="bar.html">Bar</a></li>
+          <li><a href="vintage.html">Vintage</a></li>
+          <li><a href="shops.html">Shops</a></li>
+          <li><a href="story.html">Story</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Tomigaya</h2>
+          <address class="muted">1-16-11 Tomigaya, Shibuya-ku,<br>Tokyo <span class="nowrap">151-0063</span></address>
+          <p><a href="shops.html">All shops</a></p>
+        </div>
+      </div>
+      <p class="concept-note">Concept redesign by Leo Linsley — not affiliated with Fuglen.</p>
+      <p class="photo-note">Photography from Unsplash. Unless captioned as Fuglen, images are stand-ins and do not show Fuglen’s shops, products or furniture.</p>
+    </div>
+  </footer>
+</body>
+</html>

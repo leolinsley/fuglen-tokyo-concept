@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ja" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>コーヒー｜Fuglen Tokyo</title>
+  <meta name="description" content="Fuglen Coffee Roastersのノルディックスタイル浅煎り。ハンドドリップ、エスプレッソ、メニュー例。">
+  <meta name="robots" content="noindex">
+  <link rel="alternate" hreflang="en" href="../coffee.html">
+  <meta name="theme-color" content="#ffffff">
+  <script>
+    /* set theme before first paint (night 18:00–06:00 local, unless toggled) */
+    (function () {
+      var d = document.documentElement, t;
+      d.className = "js";
+      try { t = sessionStorage.getItem("fuglen-theme"); } catch (e) {}
+      if (!t) { var h = new Date().getHours(); t = h >= 18 || h < 6 ? "night" : "day"; }
+      d.dataset.theme = t;
+    })();
+  </script>
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="wordmark" href="index.html" aria-label="Fuglen Tokyo ホーム">
+        <svg class="bird" viewBox="0 0 48 40" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M2 9l13 8h12a8 8 0 0 1 13-8l7 3-6 3v4a14 14 0 0 1-14 14h-3A14 14 0 0 1 11 21zM34 9.6a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4z"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M21 32v7M29 32v7"/></svg>
+        <span class="wordmark-text"><span class="wordmark-name">FUGLEN</span><span class="wordmark-sub">TOKYO</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-label-text">メニュー</span></button>
+      <nav class="site-nav" id="site-nav" aria-label="メインメニュー">
+        <ul>
+          <li><a href="coffee.html" aria-current="page">コーヒー <span lang="en" aria-hidden="true">Coffee</span></a></li>
+          <li><a href="bar.html">バー <span lang="en" aria-hidden="true">Bar</span></a></li>
+          <li><a href="vintage.html">ヴィンテージ <span lang="en" aria-hidden="true">Vintage</span></a></li>
+          <li><a href="shops.html">店舗 <span lang="en" aria-hidden="true">Shops</span></a></li>
+          <li><a href="story.html">ストーリー <span lang="en" aria-hidden="true">Story</span></a></li>
+        </ul>
+      </nav>
+      <a class="lang-switch" href="../coffee.html" lang="en" hreflang="en" aria-label="EN, English">EN</a>
+      <button class="theme-toggle" type="button" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M19.100 4.900l-1.800 1.800M6.700 17.300l-1.800 1.800"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/></svg>
+        <span class="visually-hidden">夜モード</span>
+        <span class="theme-label" aria-hidden="true">昼</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <figure class="photo banner"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&amp;fit=crop&amp;q=75&amp;w=1000" srcset="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&amp;fit=crop&amp;q=75&amp;w=600 600w, https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&amp;fit=crop&amp;q=75&amp;w=1000 1000w, https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&amp;fit=crop&amp;q=75&amp;w=1800 1800w" sizes="100vw" data-photo="coffee-banner" width="1200" height="900" alt="カウンターで手で淹れられるコーヒー" fetchpriority="high"></figure>
+    <section class="page-hero">
+      <div class="wrap">
+        <h1>浅煎りを、<em>クリアに。</em></h1>
+        <span class="jp" lang="en">Coffee</span>
+        <p class="lede">甘さ、クリーンさ、フレッシュさを保つノルディックスタイルの焙煎。スモーキーな焙煎臭はありません。</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap split">
+        <div class="reveal">
+          <span class="jp" lang="en">Roasting</span>
+          <h2>私たちの焙煎</h2>
+          <p>Fuglen Coffee Roastersは自社の焙煎所です。2014年に東京で始まり、現在は川崎の登戸にあります。</p>
+          <p>ノルディックスタイルの浅煎りで、焙煎の味ではなく、豆そのものの個性を引き出します。</p>
+          <p><a class="more" href="shops.html#roasters">焙煎所へ</a></p>
+        </div>
+        <div class="reveal"><figure class="photo"><img src="https://images.unsplash.com/photo-1777383505116-4c736a35ad38?auto=format&amp;fit=crop&amp;q=75&amp;w=1000" srcset="https://images.unsplash.com/photo-1777383505116-4c736a35ad38?auto=format&amp;fit=crop&amp;q=75&amp;w=600 600w, https://images.unsplash.com/photo-1777383505116-4c736a35ad38?auto=format&amp;fit=crop&amp;q=75&amp;w=1000 1000w, https://images.unsplash.com/photo-1777383505116-4c736a35ad38?auto=format&amp;fit=crop&amp;q=75&amp;w=1800 1800w" sizes="(min-width: 60rem) 40vw, 100vw" data-photo="coffee-roastery" width="1200" height="900" alt="焙煎機の冷却トレイにある焙煎したての豆" loading="lazy" decoding="async"></figure></div>
+      </div>
+      <div class="wrap">
+        <ol class="notes notes--3 reveal">
+          <li><h3>浅煎り</h3><p>カップの中は、甘く、クリーンで、フレッシュ。</p></li>
+          <li><h3>煙の香りなし</h3><p>スモーキーな風味が出るずっと手前で焙煎を止めます。</p></li>
+          <li><h3>ダイレクトトレード</h3><p>コーヒー豆はダイレクトトレードで仕入れています。</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--band">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="jp" lang="en">Brewing</span><h2>ふたつの淹れ方</h2></div>
+        <ol class="notes notes--2 reveal">
+          <li><h3>ハンドドリップ</h3><p class="muted">挽いた豆に、手でゆっくりお湯を注ぎます。浅煎りの甘さがよく伝わる一杯です。</p></li>
+          <li><h3>エスプレッソ</h3><p class="muted">少量で濃厚。そのままでも、ミルクと合わせても。</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap split split--top">
+        <div class="menu reveal">
+          <span class="jp" lang="en">Menu</span>
+          <h2>昼のメニュー</h2>
+          <p class="menu-label">メニュー例</p>
+          <h3>フィルター</h3>
+          <ul>
+              <li><strong>ハンドドリップコーヒー</strong><span>浅煎りを一杯ずつ手で</span></li>
+          </ul>
+          <h3>エスプレッソドリンク</h3>
+          <ul>
+              <li><strong>エスプレッソ</strong><span>少量で、明るい味わい</span></li>
+              <li><strong>アメリカーノ</strong><span>エスプレッソとお湯</span></li>
+              <li><strong>カプチーノ</strong><span>エスプレッソ、スチームミルク、フォーム</span></li>
+              <li><strong>カフェラテ</strong><span>エスプレッソとたっぷりのミルク</span></li>
+          </ul>
+          <h3>フード</h3>
+          <ul>
+              <li><strong>ノルウェーワッフル（ブルノスト添え）</strong><span>ブルノストは、キャラメルのような甘さのノルウェーのブラウンチーズ</span></li>
+          </ul>
+        </div>
+        <div class="reveal"><figure class="photo photo--tall"><img src="https://images.unsplash.com/photo-1659338488967-0fff0c0480aa?auto=format&amp;fit=crop&amp;q=75&amp;w=1000" srcset="https://images.unsplash.com/photo-1659338488967-0fff0c0480aa?auto=format&amp;fit=crop&amp;q=75&amp;w=600 600w, https://images.unsplash.com/photo-1659338488967-0fff0c0480aa?auto=format&amp;fit=crop&amp;q=75&amp;w=1000 1000w, https://images.unsplash.com/photo-1659338488967-0fff0c0480aa?auto=format&amp;fit=crop&amp;q=75&amp;w=1800 1800w" sizes="(min-width: 60rem) 40vw, 100vw" data-photo="coffee-waffle" width="1200" height="900" alt="ハート型ワッフルの皿" loading="lazy" decoding="async"></figure></div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="jp" lang="en">Beans</span><h2>コーヒー豆</h2></div>
+        <p class="muted">仮の表示です。オンラインストアにはまだつながっていません。</p>
+        <ul class="grid grid--trio">
+          <li class="item reveal">
+            <figure class="photo"><img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&amp;fit=crop&amp;q=75&amp;w=1000" srcset="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&amp;fit=crop&amp;q=75&amp;w=600 600w, https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&amp;fit=crop&amp;q=75&amp;w=1000 1000w, https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&amp;fit=crop&amp;q=75&amp;w=1800 1800w" sizes="(min-width: 60rem) 40vw, 100vw" data-photo="beans-1" width="1200" height="900" alt="焙煎されたコーヒー豆" loading="lazy" decoding="async"></figure>
+            <div class="item-body">
+              <h3>コーヒー 1</h3>
+              <p>産地：確認中</p>
+              <p>風味：確認中</p>
+              <button class="btn" type="button" aria-disabled="true" data-demo-message="コンセプトサイトのため、オンライン販売は利用できません。" data-status-target="beans-status">準備中<span class="visually-hidden">：コーヒー 1</span></button>
+            </div>
+          </li>
+          <li class="item reveal">
+            <figure class="photo"><img src="https://images.unsplash.com/photo-1675306408031-a9aad9f23308?auto=format&amp;fit=crop&amp;q=75&amp;w=1000" srcset="https://images.unsplash.com/photo-1675306408031-a9aad9f23308?auto=format&amp;fit=crop&amp;q=75&amp;w=600 600w, https://images.unsplash.com/photo-1675306408031-a9aad9f23308?auto=format&amp;fit=crop&amp;q=75&amp;w=1000 1000w, https://images.unsplash.com/photo-1675306408031-a9aad9f23308?auto=format&amp;fit=crop&amp;q=75&amp;w=1800 1800w" sizes="(min-width: 60rem) 40vw, 100vw" data-photo="beans-2" width="1200" height="900" alt="山盛りの焙煎豆のアップ" loading="lazy" decoding="async"></figure>
+            <div class="item-body">
+              <h3>コーヒー 2</h3>
+              <p>産地：確認中</p>
+              <p>風味：確認中</p>
+              <button class="btn" type="button" aria-disabled="true" data-demo-message="コンセプトサイトのため、オンライン販売は利用できません。" data-status-target="beans-status">準備中<span class="visually-hidden">：コーヒー 2</span></button>
+            </div>
+          </li>
+          <li class="item reveal">
+            <figure class="photo"><img src="https://images.unsplash.com/photo-1587734195503-904fca47e0e9?auto=format&amp;fit=crop&amp;q=75&amp;w=1000" srcset="https://images.unsplash.com/photo-1587734195503-904fca47e0e9?auto=format&amp;fit=crop&amp;q=75&amp;w=600 600w, https://images.unsplash.com/photo-1587734195503-904fca47e0e9?auto=format&amp;fit=crop&amp;q=75&amp;w=1000 1000w, https://images.unsplash.com/photo-1587734195503-904fca47e0e9?auto=format&amp;fit=crop&amp;q=75&amp;w=1800 1800w" sizes="(min-width: 60rem) 40vw, 100vw" data-photo="beans-3" width="1200" height="900" alt="白い器に入った焙煎豆" loading="lazy" decoding="async"></figure>
+            <div class="item-body">
+              <h3>コーヒー 3</h3>
+              <p>産地：確認中</p>
+              <p>風味：確認中</p>
+              <button class="btn" type="button" aria-disabled="true" data-demo-message="コンセプトサイトのため、オンライン販売は利用できません。" data-status-target="beans-status">準備中<span class="visually-hidden">：コーヒー 3</span></button>
+            </div>
+          </li>
+        </ul>
+        <p class="status" id="beans-status" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="wordmark-name">FUGLEN</p>
+          <p class="muted">「Fuglen」はノルウェー語で「鳥」。<br>昼はコーヒー、夜はカクテル。</p>
+        </div>
+        <nav aria-label="フッターメニュー">
+          <h2>メニュー</h2>
+          <ul>
+          <li><a href="coffee.html">コーヒー</a></li>
+          <li><a href="bar.html">バー</a></li>
+          <li><a href="vintage.html">ヴィンテージ</a></li>
+          <li><a href="shops.html">店舗</a></li>
+          <li><a href="story.html">ストーリー</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>富ヶ谷</h2>
+          <address class="muted"><span class="nowrap">〒151-0063</span><br>東京都渋谷区富ヶ谷1-16-11</address>
+          <p><a href="shops.html">全店舗を見る</a></p>
+        </div>
+      </div>
+      <p class="concept-note"><span lang="en">Concept redesign by Leo Linsley — not affiliated with Fuglen.</span><br>Leo Linsleyによるコンセプトリデザインです。Fuglenとは関係ありません。</p>
+      <p class="photo-note">写真はUnsplashのものです。Fuglenと明記した写真を除き、仮のイメージであり、Fuglenの店舗・商品・家具ではありません。</p>
+    </div>
+  </footer>
+</body>
+</html>

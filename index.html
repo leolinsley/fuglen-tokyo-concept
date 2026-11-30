@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fuglen Tokyo — coffee by day, cocktails by night</title>
+  <meta name="description" content="Concept site for Fuglen Tokyo: Norwegian coffee bar by day, cocktail bar by night, in Tomigaya, Shibuya.">
+  <meta name="robots" content="noindex">
+  <link rel="alternate" hreflang="ja" href="ja/index.html">
+  <meta name="theme-color" content="#ffffff">
+  <script>
+    /* set theme before first paint (night 18:00–06:00 local, unless toggled) */
+    (function () {
+      var d = document.documentElement, t;
+      d.className = "js";
+      try { t = sessionStorage.getItem("fuglen-theme"); } catch (e) {}
+      if (!t) { var h = new Date().getHours(); t = h >= 18 || h < 6 ? "night" : "day"; }
+      d.dataset.theme = t;
+    })();
+  </script>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="wordmark" href="index.html" aria-label="Fuglen Tokyo — home" aria-current="page">
+        <svg class="bird" viewBox="0 0 48 40" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M2 9l13 8h12a8 8 0 0 1 13-8l7 3-6 3v4a14 14 0 0 1-14 14h-3A14 14 0 0 1 11 21zM34 9.6a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4z"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M21 32v7M29 32v7"/></svg>
+        <span class="wordmark-text"><span class="wordmark-name">FUGLEN</span><span class="wordmark-sub">TOKYO</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-label-text">Menu</span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="coffee.html">Coffee <span lang="ja" aria-hidden="true">コーヒー</span></a></li>
+          <li><a href="bar.html">Bar <span lang="ja" aria-hidden="true">バー</span></a></li>
+          <li><a href="vintage.html">Vintage <span lang="ja" aria-hidden="true">ヴィンテージ</span></a></li>
+          <li><a href="shops.html">Shops <span lang="ja" aria-hidden="true">店舗</span></a></li>
+          <li><a href="story.html">Story <span lang="ja" aria-hidden="true">物語</span></a></li>
+        </ul>
+      </nav>
+      <a class="lang-switch" href="ja/index.html" lang="ja" hreflang="ja">日本語</a>
+      <button class="theme-toggle" type="button" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M19.100 4.900l-1.800 1.800M6.700 17.300l-1.800 1.800"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/></svg>
+        <span class="visually-hidden">Night mode</span>
+        <span class="theme-label" aria-hidden="true">Day</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <figure class="photo"><img src="https://images.unsplash.com/photo-1742395166051-a9463e4b510b?auto=format&amp;fit=crop&amp;q=75&amp;w=1000" srcset="https://images.unsplash.com/photo-1742395166051-a9463e4b510b?auto=format&amp;fit=crop&amp;q=75&amp;w=600 600w, https://images.unsplash.com/photo-1742395166051-a9463e4b510b?auto=format&amp;fit=crop&amp;q=75&amp;w=1000 1000w, https://images.unsplash.com/photo-1742395166051-a9463e4b510b?auto=format&amp;fit=crop&amp;q=75&amp;w=1800 1800w" sizes="100vw" data-photo="home-hero" width="1200" height="900" alt="Staff behind a Fuglen coffee bar, a table lamp glowing on the counter" fetchpriority="high"><figcaption>Fuglen, Hakata (Fukuoka) · K.T. Francis</figcaption></figure>
+      <div class="hero-copy">
+        <div class="wrap">
+          <p class="kicker">Café &amp; bar · Tomigaya, Shibuya</p>
+          <h1><span>Oslo since 1963.</span> <span>Tokyo since 2012.</span></h1>
+          <p>A Norwegian coffee bar on a quiet Tokyo backstreet. Light-roast coffee by day, cocktails by night, and mid-century Norwegian furniture you can take home.</p>
+          <div class="actions">
+            <a class="btn" href="shops.html">Find a shop</a>
+            <a class="btn btn--ghost" href="story.html">Our story</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="jp" lang="ja">昼と夜</span><h2>One room, two moods</h2></div>
+        <div class="daynight reveal">
+          <article class="is-day">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9L7 7M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg>
+            <h3>By day, coffee</h3>
+            <p>Hand-drip filter, espresso drinks and a Norwegian waffle with brown cheese.</p>
+            <button class="btn btn--ghost" type="button" data-set-theme="day" aria-pressed="false">See it by day</button>
+          </article>
+          <article class="is-night">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg>
+            <h3>By night, cocktails</h3>
+            <p>The lamps come up, the cups make way for glasses, and the ginger daiquiri comes out.</p>
+            <button class="btn btn--ghost" type="button" data-set-theme="night" aria-pressed="false">See it by night</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="jp" lang="ja">三つの顔</span><h2>Coffee, bar, vintage</h2></div>
+        <ul class="grid grid--trio">
+        <li class="card reveal">
+          <figure class="photo photo--square"><img src="https://images.unsplash.com/photo-1587955245893-389f2215c6eb?auto=format&amp;fit=crop&amp;q=75&amp;w=1000" srcset="https://images.unsplash.com/photo-1587955245893-389f2215c6eb?auto=format&amp;fit=crop&amp;q=75&amp;w=600 600w, https://images.unsplash.com/photo-1587955245893-389f2215c6eb?auto=format&amp;fit=crop&amp;q=75&amp;w=1000 1000w, https://images.unsplash.com/photo-1587955245893-389f2215c6eb?auto=format&amp;fit=crop&amp;q=75&amp;w=1800 1800w" sizes="(min-width: 60rem) 40vw, 100vw" data-photo="home-coffee" width="1200" height="900" alt="Water pouring into a filter full of blooming coffee grounds" loading="lazy" decoding="async"></figure>
+          <span class="jp" lang="ja">コーヒー</span>
+          <h3>Coffee</h3>
+          <p>Nordic-style light roast from our own roastery: sweet, clean and fresh.</p>
+          <p><a class="more" href="coffee.html">About our coffee</a></p>
+        </li>
+        <li class="card reveal">
+          <figure class="photo photo--square"><img src="https://images.unsplash.com/photo-1597075687490-8f673c6c17f6?auto=format&amp;fit=crop&amp;q=75&amp;w=1000" srcset="https://images.unsplash.com/photo-1597075687490-8f673c6c17f6?auto=format&amp;fit=crop&amp;q=75&amp;w=600 600w, https://images.unsplash.com/photo-1597075687490-8f673c6c17f6?auto=format&amp;fit=crop&amp;q=75&amp;w=1000 1000w, https://images.unsplash.com/photo-1597075687490-8f673c6c17f6?auto=format&amp;fit=crop&amp;q=75&amp;w=1800 1800w" sizes="(min-width: 60rem) 40vw, 100vw" data-photo="home-bar" width="1200" height="900" alt="A cocktail glass on a counter with bar shelves behind" loading="lazy" decoding="async"></figure>
+          <span class="jp" lang="ja">バー</span>
+          <h3>Bar</h3>
+          <p>When evening comes, the coffee bar turns into a cocktail bar.</p>
+          <p><a class="more" href="bar.html">The evening bar</a></p>
+        </li>
+        <li class="card reveal">
+          <figure class="photo photo--square"><img src="https://images.unsplash.com/photo-1506332088442-9e0024864f5d?auto=format&amp;fit=crop&amp;q=75&amp;w=1000" srcset="https://images.unsplash.com/photo-1506332088442-9e0024864f5d?auto=format&amp;fit=crop&amp;q=75&amp;w=600 600w, https://images.unsplash.com/photo-1506332088442-9e0024864f5d?auto=format&amp;fit=crop&amp;q=75&amp;w=1000 1000w, https://images.unsplash.com/photo-1506332088442-9e0024864f5d?auto=format&amp;fit=crop&amp;q=75&amp;w=1800 1800w" sizes="(min-width: 60rem) 40vw, 100vw" data-photo="home-vintage" width="1200" height="900" alt="A mid-century armchair with mustard upholstery and wooden legs" loading="lazy" decoding="async"></figure>
+          <span class="jp" lang="ja">ヴィンテージ</span>
+          <h3>Vintage</h3>
+          <p>The room is furnished with mid-century Norwegian design, and it is for sale.</p>
+          <p><a class="more" href="vintage.html">Browse the furniture</a></p>
+        </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--band">
+      <div class="wrap split">
+        <div class="reveal">
+          <span class="jp" lang="ja">店舗</span>
+          <h2>Where to find us</h2>
+          <p class="lede">Tomigaya was Fuglen’s first branch outside Norway. Today you can find us in Tokyo, Kawasaki, Kyoto and Fukuoka.</p>
+          <ul class="shop-list">
+            <li><strong>Tomigaya</strong><span>Coffee &amp; Bar</span></li>
+            <li><strong>Asakusa</strong><span>Coffee &amp; Bar</span></li>
+            <li><strong>Hanegi Kōen</strong><span>Coffee &amp; Bar</span></li>
+            <li><strong>Sangūbashi</strong><span>Coffee</span></li>
+            <li><strong>Noborito, Kawasaki</strong><span>Coffee &amp; Roastery</span></li>
+            <li><strong>Kyoto</strong><span>Coffee</span></li>
+            <li><strong>Hakata, Fukuoka</strong><span>Coffee &amp; Bar</span></li>
+            <li><strong>Keyaki Dori, Fukuoka</strong><span>Coffee &amp; Bar</span></li>
+          </ul>
+          <div class="actions"><a class="btn" href="shops.html">Addresses and maps</a></div>
+        </div>
+        <div class="reveal"><figure class="photo photo--tall"><img src="https://images.unsplash.com/photo-1688092807543-443a584e5a26?auto=format&amp;fit=crop&amp;q=75&amp;w=1000" srcset="https://images.unsplash.com/photo-1688092807543-443a584e5a26?auto=format&amp;fit=crop&amp;q=75&amp;w=600 600w, https://images.unsplash.com/photo-1688092807543-443a584e5a26?auto=format&amp;fit=crop&amp;q=75&amp;w=1000 1000w, https://images.unsplash.com/photo-1688092807543-443a584e5a26?auto=format&amp;fit=crop&amp;q=75&amp;w=1800 1800w" sizes="(min-width: 60rem) 40vw, 100vw" data-photo="home-shop" width="1200" height="900" alt="Menu board on the wall outside Fuglen Tokyo" loading="lazy" decoding="async"><figcaption>Fuglen Tokyo, Tomigaya · Suzi Kim</figcaption></figure></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap split">
+        <div class="reveal">
+          <span class="jp" lang="ja">お知らせ</span>
+          <h2>Letters from the bird</h2>
+          <p class="muted">News about coffee, evenings and furniture, now and then.</p>
+          <form class="signup" data-demo-message="Thank you. This is a concept, so nothing was sent or saved." data-status-target="signup-status">
+            <label class="visually-hidden" for="email">Email address</label>
+            <input id="email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            <button class="btn" type="submit">Subscribe</button>
+          </form>
+          <p class="status" id="signup-status" role="status"></p>
+        </div>
+        <div class="reveal">
+          <p class="kicker">Instagram · handle TBC</p>
+          <div class="insta">
+            <figure class="photo photo--square"><img src="https://images.unsplash.com/photo-1495862433577-132cf20d7902?auto=format&amp;fit=crop&amp;q=75&amp;w=1000" srcset="https://images.unsplash.com/photo-1495862433577-132cf20d7902?auto=format&amp;fit=crop&amp;q=75&amp;w=600 600w, https://images.unsplash.com/photo-1495862433577-132cf20d7902?auto=format&amp;fit=crop&amp;q=75&amp;w=1000 1000w, https://images.unsplash.com/photo-1495862433577-132cf20d7902?auto=format&amp;fit=crop&amp;q=75&amp;w=1800 1800w" sizes="(min-width: 60rem) 40vw, 100vw" data-photo="insta-1" width="1200" height="900" alt="Coffee being poured into a small cup" loading="lazy" decoding="async"></figure>
+            <figure class="photo photo--square"><img src="https://images.unsplash.com/photo-1565011723615-24fb1ac908f8?auto=format&amp;fit=crop&amp;q=75&amp;w=1000" srcset="https://images.unsplash.com/photo-1565011723615-24fb1ac908f8?auto=format&amp;fit=crop&amp;q=75&amp;w=600 600w, https://images.unsplash.com/photo-1565011723615-24fb1ac908f8?auto=format&amp;fit=crop&amp;q=75&amp;w=1000 1000w, https://images.unsplash.com/photo-1565011723615-24fb1ac908f8?auto=format&amp;fit=crop&amp;q=75&amp;w=1800 1800w" sizes="(min-width: 60rem) 40vw, 100vw" data-photo="insta-2" width="1200" height="900" alt="Small heart-shaped waffles with toppings on a plate" loading="lazy" decoding="async"></figure>
+            <figure class="photo photo--square"><img src="https://images.unsplash.com/photo-1500217052183-bc01eee1a74e?auto=format&amp;fit=crop&amp;q=75&amp;w=1000" srcset="https://images.unsplash.com/photo-1500217052183-bc01eee1a74e?auto=format&amp;fit=crop&amp;q=75&amp;w=600 600w, https://images.unsplash.com/photo-1500217052183-bc01eee1a74e?auto=format&amp;fit=crop&amp;q=75&amp;w=1000 1000w, https://images.unsplash.com/photo-1500217052183-bc01eee1a74e?auto=format&amp;fit=crop&amp;q=75&amp;w=1800 1800w" sizes="(min-width: 60rem) 40vw, 100vw" data-photo="insta-3" width="1200" height="900" alt="A short cocktail in a patch of warm light" loading="lazy" decoding="async"></figure>
+            <figure class="photo photo--square"><img src="https://images.unsplash.com/photo-1631125915902-d8abe9225ff2?auto=format&amp;fit=crop&amp;q=75&amp;w=1000" srcset="https://images.unsplash.com/photo-1631125915902-d8abe9225ff2?auto=format&amp;fit=crop&amp;q=75&amp;w=600 600w, https://images.unsplash.com/photo-1631125915902-d8abe9225ff2?auto=format&amp;fit=crop&amp;q=75&amp;w=1000 1000w, https://images.unsplash.com/photo-1631125915902-d8abe9225ff2?auto=format&amp;fit=crop&amp;q=75&amp;w=1800 1800w" sizes="(min-width: 60rem) 40vw, 100vw" data-photo="insta-4" width="1200" height="900" alt="Three clay vases on a pale surface" loading="lazy" decoding="async"></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="wordmark-name">FUGLEN</p>
+          <p class="muted">“Fuglen” means “the bird” in Norwegian.<br>Coffee by day, cocktails by night.</p>
+        </div>
+        <nav aria-label="Footer">
+          <h2>Explore</h2>
+          <ul>
+          <li><a href="coffee.html">Coffee</a></li>
+          <li><a href="bar.html">Bar</a></li>
+          <li><a href="vintage.html">Vintage</a></li>
+          <li><a href="shops.html">Shops</a></li>
+          <li><a href="story.html">Story</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Tomigaya</h2>
+          <address class="muted">1-16-11 Tomigaya, Shibuya-ku,<br>Tokyo <span class="nowrap">151-0063</span></address>
+          <p><a href="shops.html">All shops</a></p>
+        </div>
+      </div>
+      <p class="concept-note">Concept redesign by Leo Linsley — not affiliated with Fuglen.</p>
+      <p class="photo-note">Photography from Unsplash. Unless captioned as Fuglen, images are stand-ins and do not show Fuglen’s shops, products or furniture.</p>
+    </div>
+  </footer>
+</body>
+</html>
